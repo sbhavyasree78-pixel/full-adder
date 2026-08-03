@@ -1,0 +1,67 @@
+# Half Adder Using Verilog
+
+## Objective
+Design and simulate a Half Adder using Verilog HDL.
+
+## Files
+
+- half_adder.v
+- half_adder_tb.v
+- README.md
+
+## Logic Equations
+
+Sum = A XOR B
+
+Carry = A AND B
+
+## Truth Table
+
+| A | B | Sum | Carry |
+|---|---|-----|-------|
+|0|0|0|0|
+|0|1|1|0|
+|1|0|1|0|
+|1|1|0|1|
+
+## Simulation
+
+Compile:
+
+vlog half_adder.v
+vlog half_adder_tb.v
+
+Run:
+
+vsim half_adder_tb
+
+Execute:
+
+run -all
+
+## Expected Output
+
+A B | Sum Carry
+
+0 0 | 0 0
+
+0 1 | 1 0
+
+1 0 | 1 0
+
+1 1 | 0 1
+
+## Applications
+
+- Binary arithmetic circuits
+- Arithmetic Logic Units (ALUs)
+- Digital processors
+- Educational digital design projects
+
+## Author
+
+Name: __________________
+
+Course: __________________
+
+Date: __________________
